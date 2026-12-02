@@ -119,7 +119,7 @@
 /* Begin PBXNativeTarget section */
 		E1000101000000000000001 /* CarPlayTV */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F1000101000000000000003 /* Build configuration list for PBXNativeTarget "CarPlayTV" */;
+			buildConfigurationList = F10001001000000000000033 /* Build configuration list for PBXNativeTarget "CarPlayTV" */;
 			buildPhases = (
 				E1000101000000000000002 /* Sources */,
 				C1000101000000000000001 /* Frameworks */,
@@ -149,7 +149,7 @@
 					};
 				};
 			};
-			buildConfigurationList = F1000101000000000000002 /* Build configuration list for PBXProject "CarPlayTV" */;
+			buildConfigurationList = F10001001000000000000032 /* Build configuration list for PBXProject "CarPlayTV" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -252,7 +252,7 @@
 			};
 			name = Release;
 		};
-		F1000101000000000000002 /* Debug */ = {
+		F1000101000000000000022 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -280,7 +280,7 @@
 			};
 			name = Debug;
 		};
-		F1000101000000000000003 /* Release */ = {
+		F1000101000000000000023 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -311,7 +311,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		F1000101000000000000002 /* Build configuration list for PBXProject "CarPlayTV" */ = {
+		F1000101000000000000032 /* Build configuration list for PBXProject "CarPlayTV" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				F1000101000000000000010 /* Debug */,
@@ -320,11 +320,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F1000101000000000000003 /* Build configuration list for PBXNativeTarget "CarPlayTV" */ = {
+		F10001001000000000000033 /* Build configuration list for PBXNativeTarget "CarPlayTV" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F1000101000000000000002 /* Debug */,
-				F1000101000000000000003 /* Release */,
+				F1000101000000000000022 /* Debug */,
+				F1000101000000000000023 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
