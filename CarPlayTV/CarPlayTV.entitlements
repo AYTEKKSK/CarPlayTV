@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  CarPlay ses kategorisi entitlement'ı.
+	  Apple, bu entitlement'ı "CarPlay Contact Us" üzerinden verir.
+	  Apple Developer Programı (99 $/yıl) üyesi olmadan verilmez.
+	-->
+	<key>com.apple.developer.carplay-audio</key>
+	<true/>
+</dict>
+</plist>
